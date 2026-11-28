@@ -1,5 +1,7 @@
 # TidyBox
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=tidybox)**
+
 Раскладывает файлы одной папки по категориям. Сначала показывает, что изменится, и перемещает файлы только в режиме применения.
 
 [Открыть демо](https://mainstarkov.github.io/tidybox/)
